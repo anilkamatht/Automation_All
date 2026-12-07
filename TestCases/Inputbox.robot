@@ -18,7 +18,6 @@ TestingInputBox
     sleep  2
     ${"First_name"}     Set Variable  id:first-name
     Element Should Be Visible    ${"First_name"}
-    Element Should Be Visible    ${"First_name"}
     #Element Should Not Be Visible    ${"First_name"}
      Input Text    ${"First_name"}      Anil
      sleep  5

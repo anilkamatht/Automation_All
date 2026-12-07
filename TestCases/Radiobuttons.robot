@@ -22,7 +22,6 @@ Testing Radio Buttons and Check Boxes
     #Selecting Check Box
     Select Checkbox    id:checkbox-1
     Select Checkbox    id:checkbox-2
-    sleep  2
-
     Unselect Checkbox    id:checkbox-2
+      sleep  2
     
