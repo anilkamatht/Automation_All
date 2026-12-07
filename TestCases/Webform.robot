@@ -42,7 +42,8 @@ Fill Complete Web Form
 
     # Years of experience (dropdown)
     Select From List By Label    ${experience}    2-4
-    Select From List By Value    ${experience}    2
+    sleep  3
+    Select From List By Value    ${experience}    3
 
     # Date
     Input Text    ${date}    08/23/2026

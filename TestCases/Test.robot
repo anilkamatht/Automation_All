@@ -14,6 +14,7 @@ MouseActions
     go to   https://demo.guru99.com/test/simple_context_menu.html
         maximize browser window
         double click element    xpath://*[@id="authentication"]/button
+        sleep    3
         handle alert    accept
         sleep    3
 

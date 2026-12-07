@@ -5,7 +5,7 @@ Library  SeleniumLibrary
 *** Test Cases ***
 RegTest
         ${spead}=   get selenium speed
-        Log To Console    ${spead}
+       Log To Console    ${spead}
         #Sleep
         #Selenium Spped
         #Selenium Timeout
