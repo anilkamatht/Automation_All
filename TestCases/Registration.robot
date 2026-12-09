@@ -2,7 +2,7 @@
 Library  SeleniumLibrary
 
 *** Variables ***
-${browser}    chrome
+${browser}    headlessfirefox
 ${siteurl}    https://demo.guru99.com/test/newtours/
 
 *** Test Cases ***

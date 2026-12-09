@@ -2,7 +2,7 @@
 Library  SeleniumLibrary
 
 *** Variables ***
-${browser}   chrome
+${browser}    headlesschrome
 ${url}   https://artoftesting.com/samplesiteforselenium
 
 *** Test Cases ***
